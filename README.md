@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ayush Jain</h1>
-<h3 align="center">Full-Stack Developer • 8× Patent Holder • CS’27</h3>
+<h3 align="center">Full-Stack Developer • 9× Patent Holder • CS’27</h3>
 <h4 align="center">Passionate about Web Development, Problem Solving, and Building Innovative Solutions 🚀</h4>
 <div align="center">
 <img src="./ayush (1).ico" alt="Ayush Jain, full-stack developer" width="200px"/></div>
@@ -16,7 +16,7 @@
 - 💬 Ask me about **Web Development, React, Node.js, JavaScript, Problem Solving**
 - 📫 How to reach me: **urayushjain@gmail.com**
 - 📄 Know about my experiences: **[My Resume](https://www.urayushjain.tech/resume)**
-- ⚡ Fun fact: *I overthink everything… and that somehow turned into 8 tech patents!*
+- ⚡ Fun fact: *I overthink everything… and that somehow turned into 9 tech patents!*
 
 ---
 
@@ -179,6 +179,7 @@
 | **AI-POWERED DIGILOCKER BASED DOCUMENTLESS ADMISSION & VERIFICATION SYSTEM** | 202611022743 | 01/05/2026 |
 | **PROOF BASED AUTOMATED ATTENDANCE VERIFICATION SYSTEM** | 202611022753 | 01/05/2026 |
 | **PROMPTLY: VERSION CONTROL FOR THE AGE OF AI** | 202611055011 | 05/06/2026 |
+| **Adaptive Behavioural Fingerprinting for Financial Market Anomaly Detection** | 202611136513  | 18/12/2026 |
 
 </div>
 
@@ -268,7 +269,7 @@
 ## 🏅 Achievements & Highlights
 
 - 🎓 **Computer Science Student** - Currently pursuing B.Tech
-- 🔬 **8 Published Patents** - Innovations in Smart Energy, Blockchain, Healthcare, EdTech, and AI
+- 🔬 **9 Published Patents** - Innovations in Smart Energy, Blockchain, Healthcare, EdTech, and AI
 - 🏆 **Full Stack Developer** - MERN Stack Specialist
 - 💡 **Problem Solver** - Passionate about creating innovative solutions
 - 🌟 **Open Source Enthusiast** - Contributing to the developer community
