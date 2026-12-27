@@ -2,7 +2,7 @@
 <h3 align="center">Full-Stack Developer • Named Inventor on 9 Patent Applications • CS’27</h3>
 <h4 align="center">Passionate about Web Development, Problem Solving, and Building Innovative Solutions 🚀</h4>
 <div align="center">
-<img src="https://www.urayushjain.tech/ayush-jain-software-engineer-portrait.jpg" alt="Ayush Jain, software development engineer and full-stack developer" width="200"/></div>
+<img src="./ayush (1).ico" alt="Ayush Jain, full-stack developer" width="200px"/></div>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=URAYUSHJAIN&label=Profile%20views&color=0e75b6&style=flat" alt="URAYUSHJAIN" />
 </p>
