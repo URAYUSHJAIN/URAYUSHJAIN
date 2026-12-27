@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I'm Ayush Jain</h1>
-<h3 align="center">Full-Stack Developer • 9× Patent Holder • CS’27</h3>
+<h3 align="center">Full-Stack Developer • Named Inventor on 9 Patent Applications • CS’27</h3>
 <h4 align="center">Passionate about Web Development, Problem Solving, and Building Innovative Solutions 🚀</h4>
 <div align="center">
-<img src="./ayush (1).ico" alt="Ayush Jain, full-stack developer" width="200px"/></div>
+<img src="https://www.urayushjain.tech/ayush-jain-software-engineer-portrait.jpg" alt="Ayush Jain, software development engineer and full-stack developer" width="200"/></div>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=URAYUSHJAIN&label=Profile%20views&color=0e75b6&style=flat" alt="URAYUSHJAIN" />
 </p>
@@ -16,7 +16,7 @@
 - 💬 Ask me about **Web Development, React, Node.js, JavaScript, Problem Solving**
 - 📫 How to reach me: **urayushjain@gmail.com**
 - 📄 Know about my experiences: **[My Resume](https://www.urayushjain.tech/resume)**
-- ⚡ Fun fact: *I overthink everything… and that somehow turned into 9 tech patents!*
+- ⚡ Fun fact: *I overthink everything… and that somehow turned into 9 patent applications!*
 
 ---
 
@@ -165,7 +165,7 @@
 ---
 
 
-## 📜 Published Patents
+## 📜 Patent Applications
 
 <div align="center">
 
@@ -174,8 +174,8 @@
 | **GENSHAKTI: AI-DRIVEN SMART ENERGY SAVER** | 202511025277 | 04/04/2025 |
 | **GENSHAKTI: AI-DRIVEN SMART ZONE SELECTION FOR RENEWABLE ENERGY** | 202511025280 | 04/04/2025 |
 | **DECENTRALIZED DOCUMENT CONTROL SYSTEM** | 202511052005 | 13/06/2025 |
-| **BLOCKCHAIN-DRIVEN PHARMACEUTICAL SUPPLY CHAIN OPTIMIZER** | 202511050913 | 13/06/2025 |
-| **AROGYAPLUS: SMART MEDICAL INSIGHTS NAVIGATOR** | 202511053921 | 20/06/2025 |
+| **BLOCKCHAIN-DRIVEN PHARMACEUTICAL SUPPLY CHAIN OPTIMIZER** | 202511052013 | 13/06/2025 |
+| **AROGYAPLUS: SMART MEDICAL INSIGHTS NAVIGATOR** | 202511053923 | 20/06/2025 |
 | **AI-POWERED DIGILOCKER BASED DOCUMENTLESS ADMISSION & VERIFICATION SYSTEM** | 202611022743 | 01/05/2026 |
 | **PROOF BASED AUTOMATED ATTENDANCE VERIFICATION SYSTEM** | 202611022753 | 01/05/2026 |
 | **PROMPTLY: VERSION CONTROL FOR THE AGE OF AI** | 202611055011 | 05/06/2026 |
@@ -269,7 +269,7 @@
 ## 🏅 Achievements & Highlights
 
 - 🎓 **Computer Science Student** - Currently pursuing B.Tech
-- 🔬 **9 Published Patents** - Innovations in Smart Energy, Blockchain, Healthcare, EdTech, and AI
+- 🔬 **Named inventor on 9 patent applications** - Innovations in Smart Energy, Blockchain, Healthcare, EdTech, and AI
 - 🏆 **Full Stack Developer** - MERN Stack Specialist
 - 💡 **Problem Solver** - Passionate about creating innovative solutions
 - 🌟 **Open Source Enthusiast** - Contributing to the developer community
